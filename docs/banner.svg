@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+<title>算力下乡 · OpenSource Rescue</title>
+<defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#d3e8b7" opacity=".16"/></pattern></defs>
+<rect width="1200" height="280" rx="26" fill="#103e35"/><rect width="1200" height="280" fill="url(#grid)"/>
+<circle cx="1055" cy="125" r="74" fill="#f9ce69"/>
+<path d="M600 280Q840 24 1010 164T1200 136V280" fill="#317662"/>
+<path d="M710 280Q1050 120 1200 166V280" fill="#8cd18a"/>
+<path d="M824 280Q1060 140 1160 189M914 280Q1090 156 1200 212M1004 280Q1130 187 1200 252" stroke="#103e35" stroke-width="4" fill="none" opacity=".5"/>
+<g transform="translate(44 76) scale(1.3)"><rect width="96" height="96" rx="24" fill="#103e35"/>
+<path d="M47 77V46" stroke="#efffc6" stroke-width="7" stroke-linecap="round"/>
+<path d="M47 61Q15 61 15 31Q47 31 47 61" fill="#a8ef99"/>
+<path d="M47 48Q47 15 80 15Q80 48 47 48" fill="#f9ce69"/>
+<path d="M72 52Q73 64 85 65Q73 66 72 79Q71 66 59 65Q71 64 72 52" fill="#fff"/></g>
+<g font-family="system-ui,sans-serif"><text x="200" y="98" font-size="28" letter-spacing="6" fill="#a8ef99">算力下乡</text><text x="196" y="164" font-size="58" font-weight="bold" fill="#fffef4">OpenSource Rescue</text><text x="200" y="212" font-size="24" fill="#e5f3df">Zero stars. One useful contribution.</text></g></svg>

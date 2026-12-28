@@ -1,3 +1,7 @@
+![算力下乡 · OpenSource Rescue](docs/banner.svg)
+
+**简体中文** · [English](README.en.md)　|　[**打开在线搜索 →**](https://phantom233qwq.github.io/opensource-rescue/)
+
 # 算力下乡 · OpenSource Rescue
 
 **给一个还没有 Star 的项目，找到一件你能帮上的事。**
@@ -38,11 +42,13 @@ python3 rescue.py
 2. 在最新代码上复现问题。设计或需求不明确时，先问维护者。
 3. 只改必要的部分，附上验证步骤和未验证项。不要批量留言或刷 PR。
 
-### 两次实践
+## 贡献记录
 
-- [VSTT #300](https://github.com/ssciwr/vstt/pull/300) · 先展示图标在不同尺寸下的效果，再提出 Qt 和 Windows 集成方案。
-- [PyMail #14](https://github.com/adisakshya/pymail/pull/14) · 复现命令行启动失败，修复解释器声明和换行符，无需连接邮箱。
+| Pull Request | 贡献 | 状态 |
+| --- | --- | --- |
+| [VSTT #300](https://github.com/ssciwr/vstt/pull/300) | Qt 窗口与 Windows 快捷方式图标 | ![草稿](https://img.shields.io/github/pulls/detail/state/ssciwr/vstt/300) |
+| [PyMail #14](https://github.com/adisakshya/pymail/pull/14) | 修复 Linux 命令行启动失败 | ![待审核](https://img.shields.io/github/pulls/detail/state/adisakshya/pymail/14) |
 
-这些是贡献示例，不代表 PR 已被合并。工具不会自动加星、留言或提交代码。
+[查看合并统计](https://phantom233qwq.github.io/opensource-rescue/#work) · 状态徽章可能有缓存，以原始 PR 为准。工具只读，不会自动加星、留言或提交代码。
 
 [MIT License](LICENSE)
